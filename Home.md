@@ -53,8 +53,9 @@ Finally, the change in the accuracy of the model is observed when the threshold_
 To solve the second part: I have changed the validation reviews and also I ran the model. The changes in the accuracy are shown below:
 
 Finally, I have changed some of the words in the input reviews to contain some of the top 10 informative words
-**Observation:**
-The negative sentiments also changed to positive sentiments and the accuracy increased drastically.
+
+**Observations:**
+* The negative sentiments also changed to positive sentiments and the accuracy increased drastically.
 * This could be because I used two negative words in the same sentence. The model could have probably taken the double negation and given the output as positive review. 
 * Also, I have used the most common informative words which made the prediction more accurate than before
 ![Screen Shot 2020-04-12 at 11 11 09 PM](https://user-images.githubusercontent.com/22124420/79092702-472be400-7d17-11ea-941f-51c61b9e9d4b.png)
