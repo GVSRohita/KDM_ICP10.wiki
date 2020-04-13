@@ -34,8 +34,8 @@ Finally, the change in the accuracy of the model is observed when the threshold_
 ![Screen Shot 2020-04-12 at 10 46 45 PM](https://user-images.githubusercontent.com/22124420/79092520-c79e1500-7d16-11ea-9e09-3dae98ac514d.png)
 ![Screen Shot 2020-04-12 at 10 46 57 PM](https://user-images.githubusercontent.com/22124420/79092521-c836ab80-7d16-11ea-8280-0d92e4985657.png)
 
+To solve the second part: I have changed the validation reviews and also I ran the model. The changes in the accuracy are shown below:
+
 ![Screen Shot 2020-04-12 at 11 11 09 PM](https://user-images.githubusercontent.com/22124420/79092702-472be400-7d17-11ea-941f-51c61b9e9d4b.png)
 ![Screen Shot 2020-04-12 at 11 11 35 PM](https://user-images.githubusercontent.com/22124420/79092704-47c47a80-7d17-11ea-8816-2d9095676ea6.png)
 
-
-To solve the second part: I have changed the validation reviews and also I ran the model. The changes in the accuracy are shown below:
