@@ -50,6 +50,7 @@ To solve the second part: I have changed the validation reviews and also I ran t
 
 Finally, I have changed some of the words in the input reviews to contain some of the top 10 informative words
 **Observation**
+The 
 ![Screen Shot 2020-04-12 at 11 11 09 PM](https://user-images.githubusercontent.com/22124420/79092702-472be400-7d17-11ea-941f-51c61b9e9d4b.png)
 ![Screen Shot 2020-04-12 at 11 11 35 PM](https://user-images.githubusercontent.com/22124420/79092704-47c47a80-7d17-11ea-8816-2d9095676ea6.png)
 
